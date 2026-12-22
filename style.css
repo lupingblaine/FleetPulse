@@ -1,0 +1,35 @@
+header[data-testid="stHeader"], #MainMenu {display:none}
+.stMainBlockContainer {padding:2rem 4% 4rem; max-width:1480px}
+.stApp {font-family:Arial,sans-serif}
+.brand,.bar,.line,.metricrow,.legend {display:flex;align-items:center;gap:12px}
+.bar,.line {justify-content:space-between}
+.bar {border-bottom:1px solid #dbe3eb;padding-bottom:19px;margin-bottom:10px}
+.brand {font-size:22px;font-weight:750;letter-spacing:-.9px}
+.logo {background:#00796b;border-radius:11px;padding:6px}
+.sub,.small,.legend {color:#617388;font-size:13px}
+.sub {font-weight:400;letter-spacing:0;border-left:1px solid #c8d2de;padding-left:14px}
+.title {font-size:30px;font-weight:700;letter-spacing:-1px;line-height:1.25}
+.heading {font-size:18px;font-weight:700;letter-spacing:-.4px}
+.metricrow {display:grid;grid-template-columns:repeat(4,1fr);margin:3px 0 10px}
+.tile,.panel {background:white;border:1px solid #dee5ed;border-radius:14px;overflow:hidden}
+.tile {padding:18px 20px}
+.num {font-size:32px;font-weight:700;line-height:1.25;letter-spacing:-1px;margin-top:6px}
+.Healthy {--ink:#007761;--bg:#e1f6ef;--dot:#12aa88}
+.Warning {--ink:#965800;--bg:#fff3d9;--dot:#efa42b}
+.Critical {--ink:#bd3444;--bg:#ffeaed;--dot:#eb5869}
+.badge {font-size:12px;color:var(--ink);background:var(--bg);padding:5px 10px;border-radius:16px;font-weight:600;white-space:nowrap}
+.dot {display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--dot);margin-right:6px;vertical-align:2px}
+.track {height:6px;background:#eaf0f5;display:flex;overflow:hidden;border-radius:6px;margin-top:12px}
+.track i {background:var(--dot)}
+.panel .line {padding:17px 20px}
+.scroll {overflow-x:auto}
+.grid {display:grid;grid-template-columns:1fr 1fr 1.2fr .85fr 1.3fr .3fr;min-width:635px;gap:9px;padding:15px 20px;align-items:center;font-size:14px}
+.labels {background:#f7f9fc;font-size:12px;color:#627488;font-weight:600}
+a.row,a.issue {display:grid;text-decoration:none!important;color:#24394e!important;border-top:1px solid #edf0f5}
+a.row:hover,a.issue:hover {background:#f1faf8}
+.row b,.issue b {color:#006f66}
+.issue {padding:18px 20px;gap:7px;font-size:14px}
+.issue .line {padding:0}
+.battery {display:inline-flex;width:40px;height:8px;border-radius:3px;background:#e3eaf0;overflow:hidden;margin-right:7px}
+.battery i {background:var(--dot)}
+@media(max-width:850px){.metricrow{grid-template-columns:repeat(2,1fr)}.sub{display:none}.tile{padding:12px}}
